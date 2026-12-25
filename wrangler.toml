@@ -1,3 +1,6 @@
 name = "cablesmapho-apn"
-main = "src/index.js"
+main = "src/index.js" # ← 現在の設定に合わせて維持してください
 compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
